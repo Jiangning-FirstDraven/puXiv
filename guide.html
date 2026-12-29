@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Reader’s guide · puXiv</title>
 <meta name="author" content="Yun Pu">
-<meta name="description" content="AI-generated mathematics drafts by Yun Pu, with version histories and human review notes.">
+<meta name="description" content="AI-generated mathematics drafts by Yun Pu, with version histories and review status.">
 <link rel="icon" href="assets/mark.svg">
 <link rel="stylesheet" href="assets/archive.css">
 <script defer src="assets/archive.js"></script>
@@ -13,23 +13,16 @@
 <body>
 <header><a class="brand" href="./" aria-label="puXiv home"><img width="34" height="34" src="assets/mark.svg" alt=""><span>puXiv</span></a>
 <nav><a href="./">Archive</a><a href="guide.html" aria-current="page">Reader’s guide</a></nav></header>
-<main><div class="text"><a class="back" href="./">← Archive</a><h1>Reader’s guide</h1><section id="review"><div class="eyebrow">Guide &nbsp; / &nbsp; 01</div><h2>AI generation and human review</h2>
-<p>I use AI to generate initial drafts, including proposed proofs. I am the sole author and curator, and I take responsibility for the material I post. Each record describes the tools used, where known, and my contributions to that version.</p>
-<p>Check the proofs and references independently. A draft can contain a subtle gap or cite a paper that does not exist. Inclusion carries no guarantee of correctness, originality or priority.</p>
-<h3>Human review labels</h3>
+<main><div class="text"><a class="back" href="./">← Archive</a><h1>Reader’s guide</h1><section id="review"><div class="eyebrow">Guide &nbsp; / &nbsp; 01</div><h2>AI models and review</h2>
+<p>For each version, puXiv lists the AI model that generated the draft and indicates who has checked the proofs.</p>
 <dl>
-<dt>Unverified</dt><dd>No human verification is recorded for this version.</dd>
-<dt>Partial</dt><dd>A person checked the parts named in the review notes. Other parts remain unchecked.</dd>
-<dt>Reviewed</dt><dd>A person reports checking the whole manuscript. The notes describe the scope and any limitations.</dd>
+<dt>AI-reviewed</dt><dd>An AI system reviewed the proofs in a separate step after the draft was generated. The proofs have not been checked by a human or verified in a formal proof system.</dd>
+<dt>Partial human review</dt><dd>A person checked the parts identified in the review notes.</dd>
+<dt>Full human review</dt><dd>A person checked the proofs throughout the manuscript.</dd>
 </dl>
-<p>These labels apply to individual versions. AI checks are recorded separately and do not count as human review or formal verification. This archive does not conduct peer review.</p></section><section id="cite"><div class="eyebrow">Guide &nbsp; / &nbsp; 02</div><h2>Versions and citations</h2>
-<p>Each manuscript keeps its identifier when revised. The index leads to the latest version. Choose a version on the manuscript page to read its PDF, review notes and revision history.</p>
-<h3>Citing a draft</h3>
-<p>Use the suggested citation for the version you read. Include the author, title, designation “AI-generated research draft”, puXiv identifier, version, date and version link. Cite the original sources directly for earlier results.</p>
-<p>Each version also includes a JSON record with the SHA-256 digest of its PDF. The digest lets you check whether your copy matches the archived file.</p></section><section id="corrections"><div class="eyebrow">Guide &nbsp; / &nbsp; 03</div><h2>Corrections and reuse</h2>
-<p>If a proof has a gap or a reference is missing, please <a href="https://github.com/Jiangning-FirstDraven/puXiv/issues/new">open an issue on GitHub</a>. Include the manuscript ID, version and page or equation number. A short explanation or counterexample is especially helpful.</p>
-<p>Issues are public. Please omit private correspondence and unpublished material.</p>
-<h3>Sharing a draft</h3>
-<p>Share a link to the version you read. This archive grants no blanket license for republication or adaptation. Check the individual entry and the terms for third-party material. Obtain permission from the relevant rights holder where required.</p></section></div></main>
+<p>Please check the arguments and references independently before relying on a result.</p></section><section id="cite"><div class="eyebrow">Guide &nbsp; / &nbsp; 02</div><h2>Versions and citations</h2>
+<p>Each manuscript keeps the same ID across revisions. Use the suggested citation and link for the version you read. Cite the original sources for earlier results.</p></section><section id="corrections"><div class="eyebrow">Guide &nbsp; / &nbsp; 03</div><h2>Corrections and reuse</h2>
+<p>To report a gap or a missing reference, <a href="https://github.com/Jiangning-FirstDraven/puXiv/issues/new">open an issue on GitHub</a>. Include the manuscript ID, version and page or equation number.</p>
+<p>Please share the link to the manuscript. Check the applicable permissions before reproducing or adapting any material.</p></section></div></main>
 <footer><span>puXiv <i>/</i> Yun Pu</span><a href="https://github.com/Jiangning-FirstDraven/puXiv/issues/new">Report a correction ↗</a></footer>
 </body></html>
