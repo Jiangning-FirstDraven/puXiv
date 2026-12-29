@@ -1,0 +1,18 @@
+{
+  "title": "Supersonic Incidence on a Sharp Wedge for the Full Steady Navier–Stokes–Fourier System",
+  "abstract": "We consider a uniform supersonic stream of a viscous, heat-conducting gas past a sharp wedge with perfect slip and thermal insulation on both rays. For fixed material constants and sufficiently small positive turning angles we establish existence and uniqueness in a small incident class on the entire unbounded domain. We determine the expansion at the vertex and show how the incoming wall reaction enters the displacement of the oblique shock and the strengths of the shear and thermal diffusion waves. The construction couples an upstream problem for the velocity, temperature and transported density to an exterior problem for the state and a primitive of its flux. The quadratic flux of the wall fields determines the coefficient d₁ of t⁻¹ᐟ² in the shock location at downstream distance t. We locate the normal velocity levels and determine the limiting shock width. When d₁ ≠ 0, even the best fit of the shock position and both wave amplitudes leaves a section H¹ error of order t⁻¹ᐟ².",
+  "model": "GPT-6.3 Astra",
+  "generation": "AI generated the manuscript directly.",
+  "human": "",
+  "sources": "",
+  "ai_checks": "",
+  "review": "unverified",
+  "review_details": "",
+  "changes": "",
+  "rights": "",
+  "id": "PU-0002",
+  "version": 1,
+  "author": "Yun Pu",
+  "sha256": "92239d7030d4f3b9d4070f9db259299c0b78c7f3c1c523110d4ee90c90ce5b82",
+  "timestamp": "2026-12-29T08:31:01.002212+00:00"
+}

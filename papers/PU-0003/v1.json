@@ -1,0 +1,18 @@
+{
+  "title": "The Global Prandtl–Meyer Problem for Supersonic Potential Flow Past a Circular Cone",
+  "abstract": "A uniform supersonic stream starts to flow along the axis of a circular cone. For each polytropic exponent γ > 1, each sufficiently small positive cone half-angle and every sufficiently large finite incoming Mach number, we construct a global self-similar weak solution of the axisymmetric potential flow equations. A single compressive shock connects the steady Taylor–Maccoll flow near the vertex to the starting flow at infinity. Two unsteady pseudo-supersonic wings adjoin a connected pseudo-subsonic region. Both sonic arcs are determined by the solution. Their interiors are noncharacteristic, with C² transmission. At each shock-sonic intersection the potential has second-order contact with a quadratic polynomial. We solve for the shock and the flow through both changes of type on one strip. Characteristic estimates at the wall, pressure bounds on two scales at the shock and quadratic identities in type and angle give the estimates needed for continuation and removal of localized sources. On every bounded physical set the flow agrees with the steady conical configuration after a finite time.",
+  "model": "GPT-6.3 Astra",
+  "generation": "AI generated the manuscript directly.",
+  "human": "",
+  "sources": "",
+  "ai_checks": "",
+  "review": "unverified",
+  "review_details": "",
+  "changes": "",
+  "rights": "",
+  "id": "PU-0003",
+  "version": 1,
+  "author": "Yun Pu",
+  "sha256": "eeaa1a1a3b2f59a3145bf8b8ddb67aa65e36d8eac2850d17cffacd4c39c261f9",
+  "timestamp": "2026-12-29T08:31:01.002212+00:00"
+}
