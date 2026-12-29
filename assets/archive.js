@@ -77,6 +77,7 @@ function drawKnot(canvas) {
   };
   const X = scale(xs,canvas.width), Y = scale(ys,canvas.height);
   ctx.lineJoin = "round";
+  ctx.strokeStyle = getComputedStyle(canvas).getPropertyValue("--amss-green").trim();
   for (const {points} of faces.sort((a,b) => a.depth-b.depth)) {
     ctx.beginPath();
     for (const [x,y] of points) ctx.lineTo(X(x),Y(y));
@@ -84,7 +85,6 @@ function drawKnot(canvas) {
     ctx.fillStyle = "#faf9f4";
     ctx.fill();
     ctx.lineWidth = (compact ? .79 : .7) * resolution;
-    ctx.strokeStyle = "#ae4626";
     ctx.stroke();
   }
 }
