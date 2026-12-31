@@ -1,0 +1,18 @@
+{
+  "title": "Steady supersonic Navier–Stokes flow past a sharp no-slip wedge",
+  "abstract": "We construct a steady isothermal Navier–Stokes flow from uniform supersonic incidence past the sharp vertex of a stationary no-slip wedge to downstream infinity. We take p = c²ρ, µ > 0 and λv = −µ. The half-angle is fixed sufficiently small before the Mach number M is taken large. In incident viscous lengths, the compression height and the diffusive width of the wall layer are comparable at axial distances of order M². On this scale we solve a limiting free boundary problem and determine a logarithmic position correction and the first pressure correction. At fixed Mach number, acoustic reflection and a transmitted shear wave relate the Blasius mass deficit to the displacement of the compression and the pressure on the face. We obtain uniform asymptotics as both the scaled distance and M tend to infinity, without a restriction on their √ relative rates. At fixed positive dimensional distance the displacement has order µ while the compression has thickness of order µ. We determine the limiting momentum balance and mechanical dissipation, including at the vertex.",
+  "model": "GPT-6.3 Astra",
+  "generation": "AI generated the manuscript directly.",
+  "human": "",
+  "sources": "",
+  "ai_checks": "AI checked the proofs after drafting. No human or formal verification has been performed.",
+  "review": "ai_reviewed",
+  "review_details": "",
+  "changes": "",
+  "rights": "",
+  "id": "PU-0005",
+  "version": 1,
+  "author": "Yun Pu",
+  "sha256": "0ee471c7d08cddb5b35efc38843109e473aa93132e00fa97f35a603b4df8cf2d",
+  "timestamp": "2026-12-31T08:36:12.319145+00:00"
+}
