@@ -16,6 +16,7 @@ h2{font-size:clamp(28px,3vw,34px);line-height:1.24;letter-spacing:-.035em}
 .hero{display:grid;grid-template-columns:1.08fr 1fr;align-items:center;padding:48px 0 56px;gap:20px}
 .eyebrow,.meta,figcaption,time{font:12px/1.65 var(--mono);color:var(--muted)}
 .eyebrow,.section-head .meta,figcaption{letter-spacing:.11em;text-transform:uppercase}
+.identifier{text-transform:none}
 .eyebrow{color:var(--amss-green);font-weight:600}
 .hero h1{font-size:clamp(94px,10.5vw,140px);line-height:1;letter-spacing:-.075em;margin:0 0 16px -.035em}
 .hero h1 span{font-style:italic;padding-right:.10em;padding-left:.02em}
@@ -27,7 +28,7 @@ figcaption{font-size:10px;text-align:center;margin-top:10px}
 .section-head{padding:0 0 13px;border-bottom:1px solid var(--ink);align-items:baseline}
 .empty,#missing{padding:24px 0;border-bottom:1px solid var(--line);color:var(--muted);font:italic 19px/1.6 var(--serif)}
 .resources{margin-top:52px}
-.row{display:grid;grid-template-columns:124px minmax(0,1fr) auto auto;align-items:center;gap:24px;min-height:98px;border-bottom:1px solid var(--line);padding:18px 0}
+.row{display:grid;grid-template-columns:154px minmax(0,1fr) auto auto;align-items:center;gap:24px;min-height:98px;border-bottom:1px solid var(--line);padding:18px 0}
 .resources .row{grid-template-columns:42px 1fr auto;min-height:66px;padding:12px 0}
 .row:hover{background:#b9924b0a}
 .name{font-size:clamp(21px,2vw,26px);letter-spacing:-.015em;line-height:1.28;overflow-wrap:anywhere}

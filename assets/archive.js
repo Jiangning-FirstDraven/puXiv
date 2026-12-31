@@ -3,11 +3,21 @@ if (tools) {
   const rows = [...document.querySelectorAll("article")];
   const search = tools.querySelector("input");
   const review = tools.querySelector("select");
+  const order = tools.querySelector("#order");
+  function sortRows() {
+    if (!order) return;
+    const sorted = [...rows].sort((a, b) => {
+      const byId = a.dataset.id.localeCompare(b.dataset.id);
+      if (order.value === "updated") return b.dataset.updated.localeCompare(a.dataset.updated) || byId;
+      return order.value === "desc" ? -byId : byId;
+    });
+    for (const row of sorted) tools.parentElement.append(row);
+  }
   function filter() {
     let count = 0;
     const term = search.value.toLowerCase().trim();
     for (const row of rows) {
-      const text = row.textContent + " " + row.dataset.abstract;
+      const text = row.textContent + " " + row.dataset.abstract + " " + row.dataset.legacy;
       row.hidden = (review.value && row.dataset.review !== review.value)
         || !text.toLowerCase().includes(term);
       if (!row.hidden) count++;
@@ -17,7 +27,8 @@ if (tools) {
   }
   tools.hidden = false;
   tools.addEventListener("input", filter);
-  window.addEventListener("pageshow", filter);
+  if (order) order.addEventListener("change", sortRows);
+  window.addEventListener("pageshow", () => {sortRows(); filter()});
   filter();
 }
 

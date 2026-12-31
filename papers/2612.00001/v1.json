@@ -1,0 +1,19 @@
+{
+  "title": "Global Existence and Uniqueness of Steady Supersonic Isothermal Navier–Stokes Flow past a Sharp Wedge",
+  "abstract": "We consider the steady two-dimensional isothermal compressible Navier–Stokes equations with perfect slip on the two rays of a sharp wedge. For a fixed supersonic incident state and sufficiently small positive wedge angles we establish global existence and uniqueness in a class prescribed by a grouped expansion at the vertex, uniform local bounds and decay at the incident end. The density stays bounded above and away from zero. The nonlinear acceleration of the first corner mode determines a radial velocity term, and the density acquires a transverse singularity of order h^(1−2θ/π) at the downstream wall. We construct the exterior flow by estimating the state together with a transverse primitive of the flux about a translated viscous shock and a diffusing wall shear. We couple the two problems by returning the velocity on a later section from the flux on an earlier one. The mass and tangential momentum balances determine the limiting shock displacement and the strength of the shear.",
+  "model": "GPT-6.3 Astra",
+  "generation": "AI generated the manuscript directly.",
+  "human": "",
+  "sources": "",
+  "ai_checks": "AI checked the proofs after drafting. No human or formal verification has been performed.",
+  "review": "ai_reviewed",
+  "review_details": "",
+  "changes": "",
+  "rights": "",
+  "id": "2612.00001",
+  "version": 1,
+  "author": "Yun Pu",
+  "sha256": "f67f25be50b268d2014d038ebc1c23dc6c8bdf7683a9f1c82619e1b623aa1e83",
+  "timestamp": "2026-12-29T08:31:01.002212+00:00",
+  "legacy_id": "PU-0001"
+}

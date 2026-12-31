@@ -1,0 +1,19 @@
+{
+  "title": "Attached conical shocks for the steady full Euler equations",
+  "abstract": "For the three-dimensional steady full Euler equations, we classify attached shocks in supersonic flow past a circular cone. We consider axisymmetric conical flows without swirl, with one compressive shock and a smooth downstream layer of positive density and pressure. For every M_(∞) > 1 and γ > 1, we prove that the cone half-angle, viewed as a function of the shock angle, has a unique critical point which is a nondegenerate maximum. Consequently, a prescribed positive cone half-angle admits exactly two, one, or no solutions according as it lies below, at, or above this maximum. We locate the sonic thresholds on the two branches. In particular, there is an interval of cone angles for which both downstream flows are everywhere subsonic. The proof uses a positive solution of the linearized Taylor–Maccoll equation and a sign estimate for the second variation. We also prove that the wall speed has a unique nondegenerate minimum on the strong branch, derive asymptotic expansions for both branches as the cone angle tends to zero, and determine how the critical cone angles depend on the incoming Mach number.",
+  "model": "GPT-6.3 Astra",
+  "generation": "AI generated the manuscript directly.",
+  "human": "",
+  "sources": "",
+  "ai_checks": "AI checked the proofs after drafting. No human or formal verification has been performed.",
+  "review": "ai_reviewed",
+  "review_details": "",
+  "changes": "",
+  "rights": "",
+  "id": "2612.00004",
+  "version": 1,
+  "author": "Yun Pu",
+  "sha256": "be797f39f817b78080a82b140b867f3e523ddbfcdd496b684cfb17410103a87f",
+  "timestamp": "2026-12-30T07:13:01.782092+00:00",
+  "legacy_id": "PU-0004"
+}
