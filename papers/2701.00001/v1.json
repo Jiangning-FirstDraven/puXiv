@@ -1,0 +1,18 @@
+{
+  "title": "Global Classical Solutions and Breakdown for Compressive Perturbations of Supersonic Expansions",
+  "abstract": "We study the two-dimensional isentropic Euler equations above a fixed smooth convex wall. For every polytropic exponent greater than one, we construct an infinite-dimensional family of compact upstream perturbations of a stationary supersonic expansion. The solutions are global in physical time and have uniformly positive density. For a subfamily, the identical incoming perturbations above a flat wall have finite classical lifespan for both signs of the amplitude. We obtain the data by continuing circular vortices backwards through the expansion over a fixed time interval. The shear of the material flow forces a nonzero acoustic component in the incoming data. We also construct a compression initially separated from all vorticity and detect it at entry into the expansion along a true acoustic ray. Uniform stability within the family coexists with breakdown for arbitrarily close data. Finally, a family of linear radiation functionals gives an infinite-codimension obstruction to two-sided global existence.",
+  "model": "GPT-6.3 Astra",
+  "generation": "AI generated the manuscript directly.",
+  "human": "",
+  "sources": "",
+  "ai_checks": "AI checked the proofs after drafting. No human or formal verification has been performed.",
+  "review": "ai_reviewed",
+  "review_details": "",
+  "changes": "",
+  "rights": "",
+  "id": "2701.00001",
+  "version": 1,
+  "author": "Yun Pu",
+  "sha256": "59e065c815c9c62d39612fdff962feed33d57f903c48614596f7d8a5592dae7e",
+  "timestamp": "2027-01-01T15:38:11.295554+00:00"
+}
